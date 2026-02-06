@@ -27,29 +27,29 @@ Projeto simples desenvolvido em python com objetivo de ***estudar o modulo 'os',
 ---
 
 ## Estrutura do projeto
-
+'''
 mini_gerenciador_arquivos/
 │
 ├── main.py # Arquivo principal (execução/testes)
 ├── arquivos.py # Funções responsáveis pela lógica
 └── README.md
-
+'''
 ---
 
 ## Como Usar
 
 1. Clone o repósitorio:
-- git clone https://github.com/seu-usuario/mini_gerenciador_arquivos.git
+- git clone https://github.com/Miguel-Marquess/mini_gerenciador_de_arquivos.git
 
 2. Entre na pasta do projeto: 
 - cd mini_gerenciador_arquivos
 
-3.Execute o arquivo principal:
+3. Execute o arquivo principal:
 - python .\main.py
 
 ## Observações 
 
-- O projeto no momento nao contém menu interativo
+- O projeto no momento não contém menu interativo
 - O foco está na lógica e funcionamento interno
 - Escrito pensando totalmente no aprendizado
 - Problemas de permissão no Windows foram tratados usando 'shutil.rmtree' com callback 'onerror'
